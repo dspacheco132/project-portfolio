@@ -24,7 +24,7 @@ export const projects: Project[] = [
     title: "EV Locator",
     description:
       "Electric Vehicle Search and Comparison Platform - A comprehensive web application for searching, comparing, and locating electric and plug-in hybrid vehicles across the North American market.",
-    image: `${CDN_BASE_URL}/public/3D-EVLOCATOR.png`,
+    image: `${CDN_BASE_URL}/public/3d-evlocator.webp`,
     tags: ["React", "TypeScript", "FastAPI", "Python", "Redis", "Docker", "Nginx", "AWS", "Cloudflare"],
     link: "https://evlocator.sagewell.com/",
     date: "2025-09-01",
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     title: "Sagewell Website",
     description:
       "Corporate website development and deployment focused on strengthening digital presence, delivering modern design, and optimizing content for the company.",
-    image: `${CDN_BASE_URL}/public/SAGEWELL-COM%20copy.gif`,
+    image: `${CDN_BASE_URL}/public/sagewell-com-copy.webp`,
     tags: ["React", "TypeScript", "Vercel", "SEO", "Strapi", "Figma", "Photoshop", "Illustrator"],
     link: "https://www.sagewell.com",
     date: "2025-08-30",
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     title: "RFIDConnect",
     description:
       "Automated attendance registration system using RFID technology for schools.",
-    image: `${CDN_BASE_URL}/public/RFIDCONNECT.png`,
+    image: `${CDN_BASE_URL}/public/rfidconnect.webp`,
     tags: [
       "RFID",
       "Attendance",
@@ -82,39 +82,39 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Swift132/rfidconnect",
     extraImages: [
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/dashboard.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-dashboard.webp`,
         alt: "Dashboard screen of RFIDConnect web app"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/login.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-login.webp`,
         alt: "Login screen of RFIDConnect"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/design-prototypes.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-design-prototypes.webp`,
         alt: "Design screens and Figma prototypes of RFIDConnect"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/hardware-wiring.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-hardware-wiring.webp`,
         alt: "RFIDConnect hardware wiring and components inside the prototype"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/lcd-display.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-lcd-display.webp`,
         alt: "RFIDConnect LCD displaying a welcome message"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/prototype-sensor.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-prototype-sensor.webp`,
         alt: "RFIDConnect prototype with student card on sensor"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/prototype-card.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-prototype-card.webp`,
         alt: "RFIDConnect prototype with student card on sensor"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/card-front.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-card-front.webp`,
         alt: "RFIDConnect student RFID card (front side)"
       },
       {
-        url: `${CDN_BASE_URL}/public/projects/rfidconnect/prototype-display.webp`,
+        url: `${CDN_BASE_URL}/public/rfidconnect-prototype-display.webp`,
         alt: "RFIDConnect prototype with student card and LCD display"
       }
     ]
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     title: "Flask AI Chat",
     description:
       "A simple AI chat application built with Flask and deployed with Docker.",
-    image: `${CDN_BASE_URL}/public/projects/flask-ai-chat/main.webp`,
+    image: `${CDN_BASE_URL}/public/flask-ai-chat-main.webp`,
     tags: ["Flask", "AI", "Docker", "Python"],
     link: "https://github.com/dspacheco132/openrouter-api.git",
     date: "2023-12-15",
@@ -137,7 +137,7 @@ export const projects: Project[] = [
     title: "Terraform Infrastructure Project",
     description:
       "AWS infrastructure setup with Terraform, creating an Ubuntu EC2 instance with proper security configuration.",
-    image: `${CDN_BASE_URL}/public/projects/terraform/main.webp`,
+    image: `${CDN_BASE_URL}/public/terraform-main.webp`,
     tags: ["Terraform", "AWS", "Infrastructure as Code", "DevOps"],
     link: "https://github.com/dspacheco132/prj-terraform.git",
     date: "2024-01-30",
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     title: "Kubernetes Web Server",
     description:
       "NGINX web server running in a Kubernetes cluster with Minikube, including ConfigMap and Ingress.",
-    image: `${CDN_BASE_URL}/public/projects/kubernetes/main.webp`,
+    image: `${CDN_BASE_URL}/public/kubernetes-main.webp`,
     tags: ["Kubernetes", "NGINX", "Minikube", "DevOps"],
     link: "https://github.com/dspacheco132/kubernets-test.git",
     date: "2024-02-15",
@@ -161,7 +161,7 @@ export const projects: Project[] = [
     title: "Docker Cleanup Script",
     description:
       "A comprehensive shell script for cleaning up Docker environments.",
-    image: `${CDN_BASE_URL}/public/projects/docker-cleanup/main.webp`,
+    image: `${CDN_BASE_URL}/public/docker-cleanup-main.webp`,
     tags: ["Docker", "Shell Script", "DevOps", "System Administration"],
     link: "https://github.com/dspacheco132/clean-docker.git",
     date: "2024-11-10",
@@ -173,7 +173,7 @@ export const projects: Project[] = [
     title: "S3 LocalStack",
     description:
       "Local AWS S3 simulation using LocalStack for development and testing purposes.",
-    image: `${CDN_BASE_URL}/public/projects/localstack/s3-localstack.png`,
+    image: `${CDN_BASE_URL}/public/localstack-s3-localstack.webp`,
     tags: ["AWS", "S3", "LocalStack", "Docker", "Development"],
     link: "https://github.com/dspacheco132/s3-local-stack.git",
     date: "2025-06-11",
@@ -227,7 +227,7 @@ export const projects: Project[] = [
     title: "Supabase Self-Hosted",
     description:
       "Docker Compose setup for self-hosting Supabase, providing a complete backend-as-a-service stack locally.",
-    image: "https://r2.diogopacheco.com/public/supabase-dashboard.png",
+    image: "https://r2.diogopacheco.com/public/supabase-dashboard.webp",
     tags: ["Supabase", "Docker", "Docker Compose", "Self-hosting", "Database", "PostgreSQL", "DevOps"],
     date: "2025-08-10",
     longDescription: "Docker Compose setup for self-hosting Supabase: PostgreSQL, Auth, Storage, and core services. Includes backup and restore scripts for development and production.",
@@ -244,7 +244,7 @@ export const projects: Project[] = [
     title: "Strapi Docker Environment",
     description:
       "Automated Strapi development environment using Docker Compose with automated installation and setup scripts.",
-    image: "https://r2.diogopacheco.com/public/analytics.png_a733bbc13e.png",
+    image: "https://r2.diogopacheco.com/public/analytics.webp",
     tags: ["Strapi", "Docker", "Docker Compose", "CMS", "TypeScript", "Node.js", "DevOps"],
     date: "2025-08-15",
     longDescription: "Automated Strapi setup via Docker Compose and an expect-based entrypoint. Provisions a TypeScript Strapi project with SQLite, domain config, custom data imports, and simple container lifecycle management for dev and production.",
@@ -255,7 +255,7 @@ export const projects: Project[] = [
     title: "Grafana Enterprise Dashboard",
     description:
       "Docker Compose setup for testing and configuring Grafana Enterprise with persistent storage and environment configuration.",
-    image: "https://r2.diogopacheco.com/public/grafana-dashboard-english.png",
+    image: "https://r2.diogopacheco.com/public/grafana-dashboard-english.webp",
     tags: ["Grafana", "Docker", "Docker Compose", "Monitoring", "Visualization", "DevOps"],
     date: "2025-08-20",
     longDescription: "Docker Compose setup for Grafana Enterprise: env-based admin config, persistent storage, restart policies, and simple management. Enables quick local testing of dashboards, data sources, and monitoring configs.",
@@ -288,7 +288,7 @@ export const projects: Project[] = [
     ],
     extraImages: [
       {
-        url: `${CDN_BASE_URL}/public/splunk-prj.png`,
+        url: `${CDN_BASE_URL}/public/splunk-prj.webp`,
         alt: "Diagram of Splunk Universal Forwarder data flow from Windows 11 EC2 to Splunk Enterprise",
         explanation: `## Data flow overview
 
@@ -323,7 +323,7 @@ export const projects: Project[] = [
     title: "URL Shortener",
     description:
       "A modern URL shortener built with Next.js, Express, Apache Cassandra, and Redis. Short links use Hashids for compact, obfuscated slugs.",
-    image: `https://r2.diogopacheco.com/public/lnk-home.png`,
+    image: `https://r2.diogopacheco.com/public/lnk-home.webp`,
     tags: ["Next.js", "React", "TypeScript", "Express", "Cassandra", "Redis", "Hashids", "Docker", "Tailwind CSS", "shadcn/ui"],
     link: "https://github.com/dspacheco132/URL-Shortener",
     date: "2026-02-02",
@@ -338,7 +338,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/dspacheco132/URL-Shortener",
     extraImages: [
       {
-        url: "https://r2.diogopacheco.com/public/system-design-url-shortner.png",
+        url: "https://r2.diogopacheco.com/public/system-design-url-shortner.webp",
         alt: "System Design — URL Shortener architecture",
         explanation: `## Architecture overview
 
@@ -348,7 +348,7 @@ export const projects: Project[] = [
 - **Separation of concerns** — Each layer scales independently`
       },
       {
-        url: "https://r2.diogopacheco.com/public/diagram-functioning-url-shortner.png",
+        url: "https://r2.diogopacheco.com/public/diagram-functioning-url-shortner.webp",
         alt: "Functioning Flow — URL Shortener request lifecycle",
         explanation: `## Request flow
 
@@ -374,7 +374,7 @@ export const projects: Project[] = [
 - Secret + custom alphabet in Hashids make slugs **non-sequential and non-guessable**`
       },
       {
-        url: "https://r2.diogopacheco.com/public/link-created-url-shortner.png",
+        url: "https://r2.diogopacheco.com/public/link-created-url-shortner.webp",
         alt: "lnk. — Shorten URL result",
         explanation: "**Copy-to-clipboard** short URL with **Open Graph** metadata for rich previews when shared on social platforms."
       }
@@ -385,7 +385,7 @@ export const projects: Project[] = [
     title: "Wazuh SIEM on AWS",
     description:
       "Deployment of a Wazuh SIEM server on an Ubuntu EC2 instance in AWS, with an agent installed on a Windows Server host for centralized security monitoring.",
-    image: `${CDN_BASE_URL}/public/siem-dashboard.png`,
+    image: `${CDN_BASE_URL}/public/siem-dashboard.webp`,
     tags: [
       "Wazuh",
       "SIEM",
@@ -406,7 +406,7 @@ export const projects: Project[] = [
     ],
     extraImages: [
       {
-        url: `${CDN_BASE_URL}/public/environment-wasuh.png`,
+        url: `${CDN_BASE_URL}/public/environment-wasuh.webp`,
         alt: "Setup photo showing AWS console and Wazuh dashboard on multiple screens",
         explanation: `Photo of the lab environment with the AWS console managing the Ubuntu EC2 instance running Wazuh and the Wazuh dashboards open, confirming that the Windows Server agent is sending events correctly.`,
       },

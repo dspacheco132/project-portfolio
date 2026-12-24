@@ -74,8 +74,8 @@ const About = () => {
       description:
         "Received the David Tavares Innovation Award from Connexall for outstanding innovation and technical achievement. This award recognizes exceptional contributions to technology innovation and creative problem-solving in the field of healthcare technology and IoT solutions.",
       images: [
-        `${CDN_BASE_URL}/public/CertificadoConnexall.webp`,
-        `${CDN_BASE_URL}/public/AtribuicaoPremioConnnexall (1).webp`,
+        `${CDN_BASE_URL}/public/certificadoconnexall.webp`,
+        `${CDN_BASE_URL}/public/atribuicao-premio-connexall.webp`,
       ],
     },
     {
@@ -89,7 +89,7 @@ const About = () => {
         "Received Merit Award from Ponta Delgada City Hall for outstanding academic performance and contributions to local technology initiatives. This recognition highlights excellence in education and commitment to advancing technology skills in the Azores region.",
       images: [
         `${CDN_BASE_URL}/public/merit-ponta-delgada.webp`,
-        `${CDN_BASE_URL}/public/MéritoEscolarCamaraPontaDelgada.webp`,
+        `${CDN_BASE_URL}/public/merito-escolar-ponta-delgada.webp`,
       ],
     },
     {
@@ -453,6 +453,8 @@ const About = () => {
                       <img
                         src="https://r2.diogopacheco.com/public/ccna_600.webp"
                         alt="CCNA Certification"
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-contain"
                       />
                     </div>

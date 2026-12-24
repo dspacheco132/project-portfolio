@@ -236,7 +236,7 @@ const Resume = () => {
       year: "2025",
       description:
         "Award for innovation and technical achievement - David Tavares",
-      image: "https://r2.diogopacheco.com/public/CertificadoConnexall.webp",
+      image: "https://r2.diogopacheco.com/public/certificadoconnexall.webp",
     },
   ];
 
@@ -507,6 +507,8 @@ const Resume = () => {
                       <img
                         src={award.image}
                         alt={award.title}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-center"
                       />
                     </div>
