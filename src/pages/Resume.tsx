@@ -199,28 +199,28 @@ const Resume = () => {
       year: "2024",
       description:
         "Recognition for excellence in cybersecurity skills competition",
-      image: "https://r2.diogopacheco.com/public/web/azores-skills-award.webp",
+      image: "https://r2.diogopacheco.com/public/azores-skills-award.webp",
     },
     {
       title: "3rd Place at Atlântico Junior - FLAD",
       organization: "FLAD",
       year: "2022",
       description: "Award for innovation and technical achievement",
-      image: "https://r2.diogopacheco.com/public/web/atlanticojunior.webp",
+      image: "https://r2.diogopacheco.com/public/atlanticojunior.webp",
     },
     {
       title: "3rd Place at SkillsPortugal - CyberSecurity",
       organization: "SkillsPortugal",
       year: "2024",
       description: "National recognition for cybersecurity skills",
-      image: "https://r2.diogopacheco.com/public/web/skills-portugal-award.webp",
+      image: "https://r2.diogopacheco.com/public/skills-portugal-award.webp",
     },
     {
       title: "Merit Award - Jolera",
       organization: "Jolera",
       year: "2024",
       description: "Recognition for outstanding technical achievement",
-      image: "https://r2.diogopacheco.com/public/web/merit-jolera.webp",
+      image: "https://r2.diogopacheco.com/public/merit-jolera.webp",
     },
     {
       title: "Merit Award - Câmara Municipal de Ponta Delgada",
@@ -228,7 +228,7 @@ const Resume = () => {
       year: "2024",
       description:
         "Recognition for contributions to local technology initiatives",
-      image: "https://r2.diogopacheco.com/public/web/merit-ponta-delgada.webp",
+      image: "https://r2.diogopacheco.com/public/merit-ponta-delgada.webp",
     },
     {
       title: "Merit Award - Connexall",
@@ -236,7 +236,7 @@ const Resume = () => {
       year: "2025",
       description:
         "Award for innovation and technical achievement - David Tavares",
-      image: "https://r2.diogopacheco.com/public/web/certificadoconnexall.webp",
+      image: "https://r2.diogopacheco.com/public/certificadoconnexall.webp",
     },
   ];
 
