@@ -49,7 +49,7 @@ const About = () => {
       category: "Cybersecurity Competition",
       description:
         "Achieved 2nd place in the regional cybersecurity skills competition. This competition tested practical skills in network security, penetration testing, incident response, and security analysis. The event brought together the best cybersecurity students from the Azores region to compete in a series of challenging real-world scenarios.",
-      images: [`${CDN_BASE_URL}/public/azores-skills-award.webp`],
+      images: [`${CDN_BASE_URL}/public/web/azores-skills-award.webp`],
       isFeatured: true,
     },
     {
@@ -61,7 +61,7 @@ const About = () => {
       category: "Cybersecurity Competition",
       description:
         "National recognition for cybersecurity skills, achieving 3rd place in Portugal's skills championship. This prestigious competition brought together the top cybersecurity talent from across the country, testing expertise in ethical hacking, security analysis, digital forensics, and secure network design.",
-      images: [`${CDN_BASE_URL}/public/skills-portugal-award.webp`],
+      images: [`${CDN_BASE_URL}/public/web/skills-portugal-award.webp`],
       isFeatured: true,
     },
     {
@@ -74,8 +74,8 @@ const About = () => {
       description:
         "Received the David Tavares Innovation Award from Connexall for outstanding innovation and technical achievement. This award recognizes exceptional contributions to technology innovation and creative problem-solving in the field of healthcare technology and IoT solutions.",
       images: [
-        `${CDN_BASE_URL}/public/CertificadoConnexall.webp`,
-        `${CDN_BASE_URL}/public/AtribuicaoPremioConnnexall (1).webp`,
+        `${CDN_BASE_URL}/public/web/certificadoconnexall.webp`,
+        `${CDN_BASE_URL}/public/web/atribuicao-premio-connexall.webp`,
       ],
     },
     {
@@ -88,8 +88,8 @@ const About = () => {
       description:
         "Received Merit Award from Ponta Delgada City Hall for outstanding academic performance and contributions to local technology initiatives. This recognition highlights excellence in education and commitment to advancing technology skills in the Azores region.",
       images: [
-        `${CDN_BASE_URL}/public/merit-ponta-delgada.webp`,
-        `${CDN_BASE_URL}/public/MéritoEscolarCamaraPontaDelgada.webp`,
+        `${CDN_BASE_URL}/public/web/merit-ponta-delgada.webp`,
+        `${CDN_BASE_URL}/public/web/merito-escolar-ponta-delgada.webp`,
       ],
     },
     {
@@ -102,7 +102,7 @@ const About = () => {
       description:
         "Received multiple Merit Awards from Jolera recognizing outstanding achievements. In 2024, received recognition as the best student, acknowledging exceptional academic performance, dedication to learning, and outstanding achievements in information technology and cybersecurity. In 2026, received Merit Award Level V for excellence in cybersecurity skills, demonstrating advanced knowledge and practical expertise in the field.",
       images: [
-        `${CDN_BASE_URL}/public/merit-jolera.webp`,
+        `${CDN_BASE_URL}/public/web/merit-jolera.webp`,
         `${CDN_BASE_URL}/public/jolera-merit-award-level-v.webp`,
       ],
     },
@@ -115,7 +115,7 @@ const About = () => {
       category: "Innovation Competition",
       description:
         "Achieved 3rd place in the Atlântico Junior FLAD competition for innovation and technical achievement. This competition focused on innovative solutions in networking and technology, showcasing creativity and practical implementation of technical concepts.",
-      images: [`${CDN_BASE_URL}/public/atlanticojunior.webp`],
+      images: [`${CDN_BASE_URL}/public/web/atlanticojunior.webp`],
     },
   ];
 
@@ -453,6 +453,8 @@ const About = () => {
                       <img
                         src="https://r2.diogopacheco.com/public/ccna_600.webp"
                         alt="CCNA Certification"
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-contain"
                       />
                     </div>
@@ -488,7 +490,7 @@ const About = () => {
                   <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 group-hover:shadow-xl transition-all duration-300">
                     <div className="w-32 h-32 mx-auto mb-4 overflow-hidden rounded-lg">
                       <img
-                        src="https://r2.diogopacheco.com/public/cyberops.webp"
+                        src="https://r2.diogopacheco.com/public/web/cyberops.webp"
                         alt="CyberOps Certification"
                         className="w-full h-full object-contain"
                       />
@@ -525,7 +527,7 @@ const About = () => {
                   <div className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 group-hover:shadow-xl transition-all duration-300">
                     <div className="w-32 h-32 mx-auto mb-4 overflow-hidden rounded-lg">
                       <img
-                        src="https://r2.diogopacheco.com/public/aws-cloud-architect.webp"
+                        src="https://r2.diogopacheco.com/public/web/aws-cloud-architect.webp"
                         alt="AWS Solutions Architect Associate"
                         className="w-full h-full object-contain"
                       />

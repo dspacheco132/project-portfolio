@@ -39,7 +39,7 @@ const ProfileSection = () => {
             <div className="absolute -inset-2 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-xl opacity-20 group-hover:opacity-30 transition-opacity" aria-hidden="true"></div>
             <Avatar className="relative h-56 w-56 border-4 border-white dark:border-gray-800 shadow-2xl">
                   <AvatarImage 
-                    src="https://r2.diogopacheco.com/public/photo-dspacheco.jpeg" 
+                    src="https://r2.diogopacheco.com/public/web/photo-dspacheco.webp" 
                     alt="Diogo Pacheco profile picture"
                     loading="eager"
                     fetchPriority="high"
